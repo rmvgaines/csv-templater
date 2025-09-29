@@ -1,0 +1,27 @@
+{
+  "esversion": 8,
+  "node": true,
+  "strict": "global",
+  "curly": true,
+  "eqeqeq": true,
+  "immed": true,
+  "latedef": "nofunc",
+  "newcap": true,
+  "noarg": true,
+  "sub": true,
+  "undef": true,
+  "unused": true,
+  "boss": true,
+  "eqnull": true,
+  "globals": {
+    "describe": false,
+    "it": false,
+    "expect": false,
+    "beforeEach": false,
+    "afterEach": false,
+    "jest": false,
+    "test": false,
+    "beforeAll": false,
+    "afterAll": false
+  }
+}
